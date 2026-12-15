@@ -1,5 +1,6 @@
-from machine import lightsleep, Pin, PWM
 from time import sleep
+
+from machine import PWM, Pin, lightsleep
 
 MAX_DUTY_CYCLE = 65_535
 FORTY_PERCENT_DUTY_CYCLE = (MAX_DUTY_CYCLE * 2) // 5
